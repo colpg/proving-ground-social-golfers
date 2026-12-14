@@ -1,0 +1,16 @@
+id = "eight_rounds"
+kind = "settle"
+theorem = "Golfers.eight_rounds"
+statement = "Golfers.eight_rounds.Statement"
+level = "hard"
+standing = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "This determines the next term of OEIS A107431: seven or eight. Give any legal eight-round schedule or prove that none exists. No symmetry or opening rounds are required. Row entries are the group labels 1..7 of the 35 players in fixed player order."
+
+[source]
+id = "Miller, Valkov and Abel (2026), Table 4, v = 35, k = 5, seven groups"
+address = "https://doi.org/10.3390/sym18020269"
+in_words = "Can the same 35 players play 8 rounds, each round partitioning everyone into seven groups of five, with no pair of players together more than once?"
+unsolved_as_of = 2026-12-14

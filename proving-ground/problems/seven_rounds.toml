@@ -1,0 +1,15 @@
+id = "seven_rounds"
+kind = "prove"
+theorem = "Golfers.seven_rounds"
+statement = "Golfers.seven_rounds.Statement"
+level = "warm-up"
+standing = "known"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "Known lower bound via RTD(5,7). See reference/proofs/seven_rounds.lean. Row entries are the group labels 1..7 of the 35 players in fixed player order."
+
+[source]
+id = "Miller, Valkov and Abel (2026), Table 4, v = 35, k = 5, seven groups"
+address = "https://doi.org/10.3390/sym18020269"
+in_words = "It is possible for the same 35 players to play 7 rounds, each round partitioning everyone into seven groups of five, with no pair of players together more than once."

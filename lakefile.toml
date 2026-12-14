@@ -1,0 +1,20 @@
+name = "social_golfers"
+defaultTargets = ["Golfers"]
+
+[[lean_lib]]
+name = "Golfers"
+
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_lib]]
+name = "Cuts"
+globs = ["Cuts.+"]
+
+[[lean_lib]]
+name = "Checks"

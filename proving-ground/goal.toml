@@ -1,0 +1,7 @@
+title = "Can 35 golfers play eight rounds in groups of five without any pair playing together twice?"
+licence = "Apache-2.0"
+statements = "Golfers.Statements"
+roots = ["eight_rounds"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["Golfers"]
+report_to = "https://oeis.org/A107431"
